@@ -47,18 +47,7 @@ Wymowa: /ˈterɪfaɪd əv/ – *teryfajd ew*
 **fed up with/of** – mający czegoś dość; zmęczony czymś\
 Wymowa: /ˌfed ˈʌp wɪð/ – *fed ap łyd*
 
-## **3. Zmartwienie i nastawienie do życia**
-
-**worry** – martwić się, zamartwiać się\
-Wymowa: /ˈwʌri/ – *łari*
-
-**full of life** – pełen życia\
-Wymowa: /ˌfʊl əv ˈlaɪf/ – *ful ew lajf*
-
-**laughing** – śmiejący się\
-Wymowa: /ˈlɑːfɪŋ/ – *lafing*
-
-## **4. Spójniki i wyrażenia**
+## **3. Spójniki i wyrażenia**
 
 **stressed** – akcentowany; nacisk\
 Wymowa: /strest/ – *strest*
@@ -75,5 +64,5 @@ Wymowa: /ˌweərˈæz/ – *łeraz*
 **whilst** – podczas gdy (brytyjski wariant *while*)\
 Wymowa: /waɪlst/ – *łajlst*
 
-**it varies** –  to zależy; bywa różnie; to się różni\
+**it varies** –  to zależy; różnie bywa; to się różni\
 Wymowa: /ɪt ˈveəriz/ – *it weriz*
