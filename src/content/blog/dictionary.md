@@ -58,7 +58,7 @@ Wymowa: /ˈwɜːd stres/ – *łerd stres*
 **while** – podczas gdy; w czasie gdy\
 Wymowa: /waɪl/ – *łajl*
 
-**whereas** – natomiast; podczas gdy\
+**whereas** – natomiast; podczas gdy, mając na uwadze, że\
 Wymowa: /ˌweərˈæz/ – *łeraz*
 
 **whilst** – podczas gdy (brytyjski wariant *while*)\
