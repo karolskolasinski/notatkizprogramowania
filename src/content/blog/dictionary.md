@@ -24,6 +24,9 @@ Wymowa: /ˌhæpi ɡəʊ ˈlʌki/ – *hepi goł laki*
 **grumpy** – zrzędliwy, marudny, markotny\
 Wymowa: /ˈɡrʌmpi/ – *grampi*
 
+**conscientiousness** – sumienność, skrupulatność \
+Wymowa: /ˌkɒnʃiˈenʃəsnəs/ (*konszienszesnes*)
+
 ## **2. Emocje i uczucia z przyimkami zależnymi**
 
 **thrilled by** – zachwycony czymś; podekscytowany czymś\
@@ -46,6 +49,9 @@ Wymowa: /ˈterɪfaɪd əv/ – *teryfajd ew*
 
 **fed up with/of** – mający czegoś dość; zmęczony czymś\
 Wymowa: /ˌfed ˈʌp wɪð/ – *fed ap łyd*
+
+**intimidated by** – onieśmielony przez coś lub kogoś, zastraszony \
+Wymowa: /ɪnˈtɪmɪdeɪtɪd baɪ/ (*intymidejtyd baj*)
 
 ## **3. Spójniki i wyrażenia**
 
